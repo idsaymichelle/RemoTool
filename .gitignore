@@ -1,0 +1,11 @@
+# runtime data
+remotool.json*
+remotool.hist*
+mtproto.dat*
+# build output
+*.exe
+*.syso
+/src/remotool
+# OS files
+.DS_Store
+Thumbs.db
