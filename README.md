@@ -2,7 +2,11 @@
 
 Telegram Remote Administration Tool for Windows.
 
-<p align="center"><img src="docs/media/screenshot.jpg" width="320" alt="RemoTool control panel in a Telegram chat"></p>
+<p align="center">
+  <img src="docs/media/phone.jpg" height="460" alt="RemoTool control panel in a Telegram chat">
+  &nbsp;&nbsp;
+  <img src="docs/media/setup.png" height="460" alt="RemoTool setup in the console">
+</p>
 
 RemoTool is a Telegram bot that runs on Windows 10 or 11 PC. You write to it from your phone, and it acts on the computer.
 
